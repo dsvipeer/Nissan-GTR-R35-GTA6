@@ -1,0 +1,128 @@
+{
+ "name": "nissang",
+ "grafts": [
+  {
+   "file": "levels.rpf",
+   "archive": "e09706a54cd04da7",
+   "name": "2a7468bd8891a982",
+   "ty": 3,
+   "like": "e9d0cd4687634eef",
+   "h32": 3204665546,
+   "virt": 524304,
+   "path": "nissang_hi.zft"
+  },
+  {
+   "file": "levels.rpf",
+   "archive": "e09706a54cd04da7",
+   "name": "5a01d4a5a3b36f3b",
+   "ty": 3,
+   "like": "ca6fb5a22fda0253",
+   "h32": 3876651474,
+   "virt": 655376,
+   "path": "nissang_mid.zft"
+  },
+  {
+   "file": "levels.rpf",
+   "archive": "e09706a54cd04da7",
+   "name": "30201f43620e6b84",
+   "ty": 3,
+   "like": "d97cb42a0c5cc67d",
+   "h32": 2884126582,
+   "virt": 655376,
+   "path": "nissang.zft"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "a9917720da3a6b4c",
+   "ty": 11,
+   "like": "cbd1c839d100391d",
+   "h32": 2940587660,
+   "virt": 196608,
+   "path": "vehicleinfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "18a5b1353dd0ec9a",
+   "ty": 11,
+   "like": "8111c0e7f8aeaf34",
+   "h32": 1879499316,
+   "virt": 17840,
+   "path": "handlinginfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "f421b7c40122e5ab",
+   "ty": 11,
+   "like": "0dd1fc4025dd785d",
+   "h32": 3228099283,
+   "virt": 3520,
+   "path": "lights.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "426908fde7151db2",
+   "ty": 11,
+   "like": "415f7a30792bdd18",
+   "h32": 411006807,
+   "virt": 44528,
+   "path": "hullinfo.s21diff"
+  },
+  {
+   "file": "packs.rpf",
+   "archive": "323df7ea46ec4c21",
+   "name": "a00af9aa798e4b13",
+   "ty": 11,
+   "like": "524ae534680add5d",
+   "h32": 2195170383,
+   "virt": 108800,
+   "path": "vehicleinfostr.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "0cbf123222ec58b4",
+   "name": "5a01d4a5a3b36f3b",
+   "ty": 17,
+   "like": "ca6fb5a22fda0253",
+   "virt": 544,
+   "path": "rt_5a01d4a5a3b36f3b.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "0cbf123222ec58b4",
+   "name": "30201f43620e6b84",
+   "ty": 17,
+   "like": "d97cb42a0c5cc67d",
+   "virt": 208,
+   "path": "rt_30201f43620e6b84.s21diff"
+  },
+  {
+   "file": "pack/core_bvh4/core_bvh4.rpf",
+   "archive": "0cbf123222ec58b4",
+   "name": "2a7468bd8891a982",
+   "ty": 17,
+   "like": "e9d0cd4687634eef",
+   "virt": 352,
+   "path": "rt_2a7468bd8891a982.s21diff"
+  }
+ ],
+ "register": "nissang.s21reg",
+ "parts": [
+  {
+   "kind": "models",
+   "path": "nissang.s21models"
+  },
+  {
+   "kind": "walk",
+   "path": "nissang.s21walk"
+  },
+  {
+   "kind": "tints",
+   "path": "nissang.s21tints"
+  }
+ ],
+ "patches": []
+}
