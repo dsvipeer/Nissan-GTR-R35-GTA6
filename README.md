@@ -61,4 +61,4 @@ Sell the car first if you own it or parked it in a garage, and save. Otherwise t
 Help with problems, and the instructions in Portuguese, are in [README.txt](README.txt).
 
 ## Credits
-Assetto Corsa
+Assetto Corsa: https://www.assettoworld.com/car/nissan-gt-r35-rocket-bunny-by-hitachimedia-bucketrain
