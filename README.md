@@ -4,6 +4,20 @@ A new car of its own for GTA VI single player. It does not replace any car of th
 
 **Download:** get the zip from the [latest release](https://github.com/dsvipeer/Nissan-GTR-R35-GTA6/releases/latest).
 
+## Preview
+![The GT-R from the front](preview/front.jpg)
+
+![The GT-R from behind](preview/rear.jpg)
+
+![The GT-R from the side](preview/side.jpg)
+
+### Crash damage
+The body dents and scratches in a crash.
+
+![Dented and scratched, from behind](preview/damage_rear.jpg)
+
+![Dented, from the front](preview/damage_front.jpg)
+
 ## Features
 - Full interior
 - Working headlights, tail lights, brake lights and turn signals
