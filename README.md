@@ -19,14 +19,12 @@ The body dents and scratches in a crash.
 ![Dented, from the front](preview/damage_front.jpg)
 
 ## Features
-- Full interior
+- Full interior with working dials
 - Working headlights, tail lights, brake lights and turn signals
 - Wipers work
 - Hood, trunk and doors open
 - Crash damage
 - Takes the game's paint colours
-
-Known issue: the gauges on the dashboard do not work.
 
 ## You need
 - GTA VI build 1.0.2.1
@@ -40,6 +38,8 @@ Single player / offline only. Made and tested on VODKA; other setups have differ
 1. Close the game and install s21carloader if you do not have it yet.
 2. Copy the `mods` folder of the download into your launcher's folder and let it merge.
 3. In the launcher's Mods tab, check that `s21carloader` and `nissang` are on, then start the game.
+
+Updating from 1.0: copy the `mods` folder over the old one and replace the files.
 
 | | |
 |---|---|

@@ -1,6 +1,6 @@
 NISSAN GT-R R35 ROCKET BUNNY - add-on car for GTA VI
 by zVipeer
-Version 1.0
+Version 1.1
 
 (Portugues mais abaixo)
 
@@ -10,15 +10,12 @@ ENGLISH
 A new car of its own. It does not replace any car of the game.
 
 FEATURES
-- Full interior
+- Full interior with working dials
 - Working headlights, tail lights, brake lights and turn signals
 - Wipers work
 - Hood, trunk and doors open
 - Crash damage
 - Takes the game's paint colours
-
-KNOWN ISSUE
-- The gauges on the dashboard do not work
 
 YOU NEED
 - GTA VI build 1.0.2.1
@@ -39,6 +36,9 @@ INSTALL
       <launcher>\mods\nissang\s21car.json   (and the other files)
 4. In the launcher's Mods tab, check that s21carloader and nissang are on.
 5. Start the game through the launcher. The first start takes a little longer.
+
+UPDATING FROM 1.0
+Close the game and copy the "mods" folder over the old one. Replace the files when asked.
 
 SPAWN
 Vehicle code:  0x30201F43620E6B84
@@ -73,6 +73,8 @@ IT DOES NOT SHOW UP?
       game=D:\path\to\your\game
 - "would run past the archive": the loader has no room for all your add-on cars together,
   and then loads none of them. Turn another add-on car off in the Mods tab.
+- The dials stay still: another mod replaces the game's data.rpf, where the list of live
+  dials is. Turn that mod off to have them.
 
 CREDITS
 Assetto Corsa
@@ -84,15 +86,12 @@ PORTUGUES
 Um carro novo (add-on). Nao substitui nenhum carro do jogo.
 
 RECURSOS
-- Interior completo
+- Interior completo com painel funcionando
 - Farois, lanternas, luz de freio e setas funcionando
 - Limpadores funcionam
 - Capo, porta-malas e portas abrem
 - Danos de batida
 - Usa as cores de pintura do jogo
-
-PROBLEMA CONHECIDO
-- Os mostradores do painel nao funcionam
 
 VOCE PRECISA DE
 - GTA VI versao 1.0.2.1
@@ -114,6 +113,9 @@ INSTALACAO
       <launcher>\mods\nissang\s21car.json   (e os outros arquivos)
 4. Na aba Mods do launcher, confira se s21carloader e nissang estao ligados.
 5. Abra o jogo pelo launcher. A primeira vez demora um pouco mais.
+
+ATUALIZAR DA 1.0
+Feche o jogo e copie a pasta "mods" por cima da antiga. Substitua os arquivos.
 
 COMO CRIAR O CARRO
 Codigo do veiculo:  0x30201F43620E6B84
@@ -149,6 +151,8 @@ O CARRO NAO APARECE?
       game=D:\caminho\do\seu\jogo
 - "would run past the archive": o loader nao tem espaco para todos os seus carros add-on
   juntos, e entao nao carrega nenhum. Desligue outro carro add-on na aba Mods.
+- Os ponteiros do painel nao mexem: outro mod substitui o data.rpf do jogo, onde fica a
+  lista dos paineis. Desligue esse mod para eles funcionarem.
 
 CREDITOS
 Assetto Corsa
